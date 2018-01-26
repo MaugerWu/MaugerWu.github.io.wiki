@@ -1,7 +1,5 @@
 # Welcome to the Mauger`s wiki!
 
-![Mauger-Blog](https://www.picb.cc/image/L9c5K "Mauger-Blog")
-
 &emsp;&emsp;该 [博客](https://maugerwu.github.io/ "Mauger`s blog") 使用 [Github](https://github.com/) + [Node.js](https://nodejs.org/en/) + [Hexo](https://hexo.io/) 搭建，使用 [Litten](http://litten.me/) 的主题 [Yilia](https://github.com/litten/hexo-theme-yilia "Yilia")，同时将其同步到 [Coding](https://coding.net/u/Mauger) 上，绑定域名为：[wumz.me](https://www.wumz.me/)，Mauger 的博客正在实现和优化中，敬请期待吧！
 
 **1. 已实现的功能：**
@@ -28,5 +26,5 @@
 + 优化博客中`Links/友链`的展示
 + 优化鼠标点击效果样式
 
-
+![Mauger`s Blog](http://p33rmatkv.bkt.clouddn.com/image/jpgMauger_Blog.png)
 
