@@ -4,7 +4,7 @@
 
 **1. 已实现的功能：**
 + 添加 Yilia 博客主题
-+ 绑定域名 CNAME [wumaozheng.com](https://wumaozheng.com/)
++ Github Pages 绑定域名 CNAME [wumaozheng.com](https://wumaozheng.com/)
 + 博客同步至 Coding Pages：[wumz.me](https://www.wumz.me/)
 + 添加网站图标
 + 添加文章发表、文章搜索和文章标签
