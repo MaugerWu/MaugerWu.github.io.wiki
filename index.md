@@ -3,6 +3,7 @@
 &emsp;&emsp;该 [博客](https://maugerwu.github.io/ "Mauger`s blog") 使用 [Github](https://github.com/) + [Node.js](https://nodejs.org/en/) + [Hexo](https://hexo.io/) 搭建，使用 [Litten](http://litten.me/) 的主题 [Yilia](https://github.com/litten/hexo-theme-yilia "Yilia")，同时将其同步到 [Coding](https://coding.net/u/Mauger) 上，绑定域名为：[wumz.me](https://www.wumz.me/)，Mauger 的博客正在实现和优化中，敬请期待吧！
 
 **1. 已实现的功能：**
++ 添加网站图标
 + 添加文章发表、文章搜索和文章标签
 + 展示所有文章和所有文章标签的展示
 + 添加 Gitment 评论
