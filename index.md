@@ -2,7 +2,7 @@
 
 &emsp;&emsp;该 [博客](https://maugerwu.github.io/ "Mauger`s blog") 使用 [Github](https://github.com/) + [Node.js](https://nodejs.org/en/) + [Hexo](https://hexo.io/) 搭建，使用 [Litten](http://litten.me/) 的主题 [Yilia](https://github.com/litten/hexo-theme-yilia "Yilia")，同时将其同步到 [Coding](https://coding.net/u/Mauger) 上，Github 上绑定域名为：[wumaozheng.com](https://wumaozheng.com/)，Mauger 的博客正在实现和优化中，敬请期待吧！
 
-**1. 已实现的功能：**
+**1. 主题中已实现的功能：**
 + 添加 Yilia 博客主题
 + Github Pages 绑定域名 CNAME [wumaozheng.com](https://wumaozheng.com/)
 + 博客同步至 Coding Pages：[wumz.me](https://www.wumz.me/)
@@ -15,15 +15,15 @@
 + 优化`Gitment`评论模块的样式
 + 使用 [七牛云](https://www.qiniu.com/) 存储博客图片、相册和视频
 + 添加打赏功能
++ 文章分页
++ 适应手机端访问浏览
 
 **2. 待实现的功能：**
 + 使用 [畅言](http://changyan.kuaizhan.com/) 作为博客的评论系统
-+ 实现`相册`、`视频`功能
-+ 实现左侧目录可以收缩/展开
++ `相册`、`视频`功能
++ 左侧目录可以收缩/展开
 + 博客访问量统计、文章点击量统计
 + `SEO`网站优化、`CDN`加速
-+ 适应手机端访问浏览
-+ 文章分页
 + 微简历
 
 **3. 待优化的模块：**
