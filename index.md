@@ -1,15 +1,11 @@
 ## Welcome to the Mauger`s wiki!
 
-&emsp;&emsp;该 [博客](https://maugerwu.github.io/ "Mauger`s blog") 使用 [Github](https://github.com/) + [Node.js](https://nodejs.org/en/) + [Hexo](https://hexo.io/) 搭建，使用 [Litten](http://litten.me/) 的主题 [Yilia](https://github.com/litten/hexo-theme-yilia "Yilia")，同时将其同步到 [Coding](https://coding.net/u/Mauger) 上，Github 上绑定域名为：[wumaozheng.com](https://wumaozheng.com/)，Mauger 的博客正在实现和优化中，敬请期待吧！
+&emsp;&emsp;该 [博客](https://maugerwu.github.io/ "Mauger`s blog") 使用 [Github](https://github.com/) + [Node.js](https://nodejs.org/en/) + [Hexo](https://hexo.io/) 搭建，使用 [Litten](http://litten.me/) 的主题 [Yilia](https://github.com/litten/hexo-theme-yilia "Yilia")，Github 上绑定域名为：[wumaozheng.com](https://wumaozheng.com/)，Mauger 的博客正在实现和优化中，敬请期待吧！
 
 **1. 主题中已实现的功能：**
-+ 添加 Yilia 博客主题
-+ Github Pages 绑定域名 CNAME [wumaozheng.com](https://wumaozheng.com/)
-+ 博客同步至 Coding Pages：[wumz.me](https://www.wumz.me/)
-+ 添加网站图标
 + 添加文章发表、文章搜索和文章标签
 + 展示所有文章和所有文章标签的展示
-+ 添加 Gitment 评论
++ 添加Gitment评论
 + 实现文章部分展示
 + 优化文章中`more>>`的展示
 + 优化`Gitment`评论模块的样式
@@ -25,7 +21,7 @@
 + 文章字数统计、浏览统计
 + 左侧目录可以收缩/展开
 + 博客访问量统计、访问人数统计
-+ `SEO`网站优化、`CDN`加速
++ `SEO`网站优化、`CDN`和加速
 + 关于我—微简历
 + 留言版
 
